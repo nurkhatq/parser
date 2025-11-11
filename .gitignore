@@ -7,3 +7,6 @@ dist/
 build/
 .tox/
 .mypy_cache/
+казпочта_все_города_api.csv
+отзывы.csv
+.venv
